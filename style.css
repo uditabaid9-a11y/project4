@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
 }
 html, body {
     height: 100%;
@@ -11,31 +12,403 @@ main{
     height: 100%;
     width: 100%;
     background-color: black;
+    display: grid;
+    grid-template-columns: 21% 20% 7% 27% 21%;
+    grid-template-rows: 28% 24% 7% 17% 18%;
+
+    grid-template-areas: 
+    "lefttop topcenter1 topcenter1 topcenter2 righttop"
+    "lefttop center center center righttop"
+    "leftbottom center center center righttop"
+    "leftbottom center center center rightbottom"
+    "leftbottom bottomcenter1 bottomcenter2 bottomcenter2 rightbottom"
+    ;
+    gap: 10px;
 }
 .lefttop {
-    background-color: palevioletred;
+    background-color: rgb(244, 219, 228);
+    grid-area: lefttop;
+    border: 2px solid black;
+    border-radius: 30px;
+    padding: 20px;
 }
 .leftbottom {
-    background-color: lightblue;
+    background-color: rgb(33, 32, 32);
+    grid-area: leftbottom;
+    border: 2px solid black;
+    border-radius: 30px;
+    color: white;
+    padding: 15px;
 }
 .topcenter1 {
-    background-color: lightcoral;
+    background-color: rgb(246, 237, 237);
+    grid-area: topcenter1;
+    border: 2px solid black;
+    border-radius: 30px;
 }
 .topcenter2 {
-    background-color: lightseagreen;
+    background-color: rgb(246, 237, 237);
+    grid-area: topcenter2;
+    border: 2px solid black;
+    border-radius: 30px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
 }
 .center{
-    background-color: lightgray;
+    background-color: rgb(248, 221, 221);
+    grid-area: center;
+    border: 2px solid black;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    position: relative;
 }
 .bottomcenter1 {
-    background-color: lightpink;
+    background-color: white;
+    grid-area: bottomcenter1;
+    border: 2px solid black;
+    border-radius: 30px;
+    padding: 20px;
 }
 .bottomcenter2 {
-    background-color: lightcyan;
+    background-color: rgb(254, 232, 236);
+    grid-area: bottomcenter2;
+    border: 2px solid black;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
 }
 .righttop {
-    background-color: lightgreen;
+    background-color: rgb(246, 237, 237);
+    grid-area: righttop;
+    border: 2px solid black;
+    border-radius: 30px;
+    padding: 30px;
 }
 .rightbottom {
-    background-color: lightyellow;
+    background-color: rgb(246, 237, 237);
+    grid-area: rightbottom;
+    border: 2px solid black;
+    border-radius: 30px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+.lefttop .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.pie-chart{
+    margin-left: 70px;
+    height: 150px;
+}
+.lefttop-foot {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: left;
+    gap: 10px;
+
+}
+.lefttop-foot h2{
+    font-size: 40px;
+}
+.lefttop-foot p {
+    font-weight: 500;
+}
+.lefttop-foot button {
+    padding: 10px 15px;
+    font-size: 14px;
+    background-color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.nav h4 {
+    font-size: 20px;
+}
+
+.leftbottom-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.leftbottom-nav h3 {
+    font-size: 22px;
+}
+.leftbottom-nav span {
+    color: pink;
+}
+.leftbottom-center {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.leftbottom-center img {
+    object-fit: cover;
+    height: 170px;
+    width: 120px;
+    border-radius: 20px;
+}
+.leftbottom-foot{
+    padding: 15px;
+}
+.leftbottom-foot img{
+    height: 30px;
+    width: 30px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-right: -15px;
+    border: 2px solid black;
+}
+
+.topcenter1-nav {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    padding: 15px;
+}
+.topcenter1-nav h3 {
+    font-size: 55px;
+}
+.topcenter1-nav img {
+    height: 50px;
+    width: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid black;
+}
+.topcenter1 p {
+    font-weight: 550;
+    margin-left: 30px;
+    
+}
+.topcenter1-foot {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    
+}
+.topcenter1-foot button {
+    padding: 10px 15px;
+    font-size: 14px;
+    color: rgb(241, 125, 145);
+    background-color: rgb(246, 237, 237);
+    border: 2px solid pink;
+    border-radius: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.topcenter1-foot p{
+    font-weight: 200;
+}
+.topcenter2 p{
+    font-weight: 600;
+    font-size: 20px;
+}
+.topcenter2 h3{
+    font-size: 50px;
+    padding: 10px 0px;
+}
+.topcenter2 span{
+    color: rgb(13, 190, 13);
+    font-weight: 600;
+}
+.topcenter2-div{
+    font-size: 20px;
+}
+.topcenter2 img{
+    margin-top: 70px;
+    object-fit: cover;
+    border-radius: 20%;
+    border: 2px solid rgb(250, 198, 206);
+}
+.circle {
+    width: 50%;
+    height: 100%;
+    background: radial-gradient(rgb(245, 235, 237),rgb(249, 176, 188));
+    border-radius: 50%;
+}
+.chart img{
+    position: absolute;
+    top: 60px;
+    left: 20px;
+    height: 150px;
+    width: 200px;
+    border-radius: 30px;
+}
+.play{
+    position: absolute;
+    top: 250px;
+    left: 20px;
+    
+}
+.play button{
+    display: flex;
+    align-self: center;
+    justify-content:space-between;
+    height: 50px;
+    width: 150px;
+    border-radius: 20px;
+    border: 2px solid rgb(250, 240, 240);
+    
+}
+.play span{
+    color: rgb(4, 4, 51);
+    font-weight: 500;
+}
+.growth img{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    height: 150px;
+    width: 200px;
+    border-radius: 30px;
+}
+.rate{
+    height: 150px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid white;
+    background-color: white;
+    border-radius: 20px;
+    position: absolute;
+    right: 60px;
+    bottom: 0px;
+    gap: 5px;
+    padding: 15px;
+}
+ 
+.rate h3{
+    font-size: 30px;
+    color: rgb(12, 12, 60);
+} 
+.rate p{
+    font-weight: 200;
+}
+.rate span{
+    color: rgb(54, 241, 54);
+    font-weight: 600;
+}
+.circle img {
+    position: absolute;
+    bottom: 0;
+    height: 450px;
+}
+.bottomcenter2_div1 {
+    color: black;
+}
+.bottomcenter2_div1 h3 {
+    font-size: 25px;
+}
+.bottomcenter2_div1 p {
+    font-weight: 500;
+}
+.bottomcenter2_div1 button {
+    padding: 10px 15px;
+    font-size: 10px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.righttop img{
+    height: 60px;
+    width: 60px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-right: -15px;
+    border: 2px solid black;
+    margin-bottom: 40px;
+}
+.righttop-down p{
+    color: rgb(63, 63, 63);
+
+}
+.rightbottom img{
+    height: 100px;
+    width: 100px;
+}
+.rightbottom h2{
+    font-size: 25px;
+}
+.rightbottom button{
+    background-color: pink;
+    border-radius: 20px;
+    padding: 10px;
+}
+.righttop h3{
+    margin-bottom: 30px;
+}
+.righttop h1{
+    font-size: 70px;
+}
+.righttop span{
+    color: rgb(253, 121, 140);
+    font-weight: 600;
+}
+.righttop-right img{
+    height: 80px;
+    width: 80px;
+    margin-top: 50px;
+    border: none;
+}
+.righttop-down{
+    display: flex;
+    justify-content: space-between;
+}
+.box1{
+    height: 35px;
+    width: 35px;
+    border-radius: 5px;
+    background-color: black;
+}
+.box2{
+    height: 35px;
+    width: 35px;
+    border-radius: 5px;
+    background-color: grey;
+}
+.box3{
+    height: 35px;
+    width: 35px;
+    border-radius: 5px;
+    background-color: pink;
+}
+.box4{
+    height: 35px;
+    width: 35px;
+    border-radius: 5px;
+    background-color: rgb(251, 163, 176);
+}
+.bottom-up{
+    display: flex;
+    justify-content: center;
+    gap: 130px;
+}
+.bottom-up h3{
+    font-size: 25px;
+}
+.colors{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+.bottomcenter1 .foot{
+    font-size: 15px;
+    padding: 5px;
+    margin-left: 13px;
+    margin-top: 15px;
+    color: rgb(56, 55, 55);
 }
